@@ -1,1 +1,1 @@
-# gerenciamento-de-instancias-EC2-na-AWS.
+# gerenciamento-de-instancias-EC2-na-AWS.<img width="1408" height="768" alt="Gemini_Generated_Image_ba1vwtba1vwtba1v" src="https://github.com/user-attachments/assets/e08546bf-460f-4a86-b564-9904d7c015f1" />
